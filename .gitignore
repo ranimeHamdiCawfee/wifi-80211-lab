@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.DS_Store
+
+# capture files (large / course material) – download them yourself
+data/*.pcap
+data/*.pcapng
+data/*.zip
